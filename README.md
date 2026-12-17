@@ -43,11 +43,11 @@ Each notebook has clear **learning objectives**, explanations in Markdown, runna
 
 ## How to use it
 
-### Option 1 — Google Colab (recommended, nothing to install)
+### Option 1, Google Colab (recommended, nothing to install)
 
 Click any **Open in Colab** badge above. The first cell installs Biopython and downloads the course data automatically.
 
-### Option 2 — Run locally
+### Option 2, Run locally
 
 ```bash
 git clone https://github.com/hentablihamza/practical-biopython-course.git
@@ -85,10 +85,10 @@ Refresh everything from the original sources with [`scripts/refresh_cache.py`](s
 
 This course is part of a small set of open tools and courses for computational drug discovery:
 
-- **[practical-cheminformatics-course](https://github.com/hentablihamza/practical-cheminformatics-course)** — the companion course: 12 Colab notebooks from RDKit basics to QSAR and virtual screening.
-- **[chembl-easy](https://github.com/hentablihamza/chembl-easy)** — one-command clean, ML-ready bioactivity downloads from ChEMBL (e.g. for the EGFR target used here).
-- **[chem-curate](https://github.com/hentablihamza/chem-curate)** — reproducible bioactivity and structure curation for QSAR.
-- **[qsar-split-bench](https://github.com/hentablihamza/qsar-split-bench)** — benchmark random, scaffold, cluster, and time splits to detect data leakage.
+- **[practical-cheminformatics-course](https://github.com/hentablihamza/practical-cheminformatics-course)**, the companion course: 12 Colab notebooks from RDKit basics to QSAR and virtual screening.
+- **[chembl-easy](https://github.com/hentablihamza/chembl-easy)**, one-command clean, ML-ready bioactivity downloads from ChEMBL (e.g. for the EGFR target used here).
+- **[chem-curate](https://github.com/hentablihamza/chem-curate)**, reproducible bioactivity and structure curation for QSAR.
+- **[qsar-split-bench](https://github.com/hentablihamza/qsar-split-bench)**, benchmark random, scaffold, cluster, and time splits to detect data leakage.
 
 ## Author
 
